@@ -1,0 +1,136 @@
+{
+  "nav": {
+    "about": "About",
+    "experience": "Experience",
+    "skills": "Skills",
+    "education": "Education",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title1": "Senior",
+    "title2": "Software Test",
+    "title3": "Engineer",
+    "subtitle": "5+ years crafting quality through automation, precision, and innovation. I transform complex systems into reliable experiences.",
+    "cta1": "View My Projects",
+    "cta2": "Download CV"
+  },
+  "about": {
+    "title": "About Me",
+    "description1": "I'm a Senior Software Test Engineer with over 5 years of experience in manual and automated testing across web and mobile platforms. My expertise spans Selenium, Java, TestNG, and Cucumber, allowing me to design robust test strategies that ensure software quality.",
+    "description2": "I specialize in transforming complex testing challenges into streamlined automation solutions. From UI testing to API validation and database verification, I bring a comprehensive approach to quality assurance that prevents defects before they reach production.",
+    "stats": {
+      "years": "Years Experience",
+      "projects": "Projects Tested",
+      "commitment": "Commitment to Quality"
+    }
+  },
+  "experience": {
+    "title": "Experience",
+    "items": [
+      {
+        "company": "Zeynovia",
+        "role": "Software Test Engineer",
+        "period": "November 2023 - Present",
+        "description": "Currently leading automated and manual testing efforts for enterprise solutions. Strategizing test automation roadmaps to ensure high-velocity software delivery."
+      },
+      {
+        "company": "Clup.com",
+        "role": "Manual QA Engineer",
+        "period": "December 2023 - Present",
+        "description": "Mastered Web Services API, JIRA, and Java for complex system validations. Lead Mobile Application testing across iOS and Android platforms."
+      },
+      {
+        "company": "Silverline Teams",
+        "role": "Software Test Engineer",
+        "period": "January 2023 - November 2023",
+        "description": "Designed comprehensive Test Plans and Strategies for web platforms. Specialized in API Testing and Performance Testing using modern toolsets."
+      },
+      {
+        "company": "Osmanlar Building Materials",
+        "role": "Digital Marketing Specialist",
+        "period": "January 2022 - August 2023",
+        "description": "Managed E-commerce SEO and Digital Marketing strategies. Handled MS SQL Server management and data analysis for business intelligence."
+      },
+      {
+        "company": "Fazıl Çelebi Building Materials",
+        "role": "IT Manager",
+        "period": "October 2015 - December 2021",
+        "description": "Directed IT operations, including SQL Database Administration and system security. Implemented Accounting and ERP systems (Eta, Logo)."
+      },
+      {
+        "company": "Self-Employed",
+        "role": "IT Consultant",
+        "period": "October 2006 - October 2014",
+        "description": "Provided comprehensive IT consulting services to small and medium enterprises. Specialized in hardware maintenance, network infrastructure, and SQL Server setup."
+      }
+    ]
+  },
+  "skills": {
+    "title": "Skills",
+    "categories": {
+      "automation": "Automation & Testing",
+      "programming": "Programming",
+      "tools": "Tools & Platforms",
+      "business": "Business & Management"
+    },
+    "items": {
+      "selenium": "Selenium",
+      "playwright": "Playwright",
+      "testng": "TestNG",
+      "cucumber": "Cucumber",
+      "api": "API Testing",
+      "performance": "Performance Testing",
+      "java": "Java",
+      "sql": "SQL",
+      "github": "GitHub",
+      "postman": "Postman",
+      "jira": "Jira",
+      "appium": "Appium",
+      "gauge": "Gauge",
+      "cicd": "CI/CD",
+      "marketing": "Digital Marketing",
+      "consulting": "IT Consulting",
+      "crm": "CRM Software"
+    }
+  },
+  "education": {
+    "title": "Education & Certifications",
+    "university": {
+      "name": "Sakarya University",
+      "degree": "Computer Education & Instructional Technologies",
+      "period": "2002 - 2006"
+    },
+    "course": {
+      "name": "Software Development Engineer in Test (SDET)",
+      "year": "2021"
+    },
+    "certifications": {
+      "title": "Certifications",
+      "istqb": "ISTQB Foundation Level",
+      "salesforce": "Salesforce Administrator",
+      "dynamics": "Microsoft Dynamics 365"
+    }
+  },
+  "contact": {
+    "title": "Let's Connect",
+    "subtitle": "Have a project in mind or want to discuss opportunities? I'd love to hear from you.",
+    "info": {
+      "email": "Email",
+      "phone": "Phone",
+      "location": "Location"
+    },
+    "form": {
+      "name": "Your Name",
+      "email": "Your Email",
+      "message": "Your Message",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent successfully!",
+      "error": "An error occurred. Please try again."
+    }
+  },
+  "footer": {
+    "copyright": "© 2026 İbrahim Balta. All rights reserved.",
+    "backToTop": "Back to Top"
+  }
+}

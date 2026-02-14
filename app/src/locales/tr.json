@@ -1,0 +1,136 @@
+{
+  "nav": {
+    "about": "Hakkımda",
+    "experience": "Deneyim",
+    "skills": "Beceriler",
+    "education": "Eğitim",
+    "contact": "İletişim"
+  },
+  "hero": {
+    "title1": "Senior",
+    "title2": "Software Test",
+    "title3": "Engineer",
+    "subtitle": "5+ yıllık deneyimle otomasyon, hassasiyet ve inovasyon aracılığıyla kalite üretiyorum. Karmaşık sistemleri güvenilir deneyimlere dönüştürüyorum.",
+    "cta1": "Projelerimi Gör",
+    "cta2": "CV İndir"
+  },
+  "about": {
+    "title": "Hakkımda",
+    "description1": "Web ve mobil platformlarda manuel ve otomatik test konularında 5+ yıllık deneyime sahip bir Senior Software Test Engineer'ım. Selenium, Java, TestNG ve Cucumber uzmanlığım, sağlam test stratejileri tasarlamamı sağlıyor.",
+    "description2": "Karmaşık test zorluklarını optimize edilmiş otomasyon çözümlerine dönüştürme konusunda uzmanım. UI testinden API doğrulamaya ve veritabanı doğrulamaya kadar, kusurların üretime ulaşmasını önleyen kapsamlı bir kalite güvence yaklaşımı getiriyorum.",
+    "stats": {
+      "years": "Yıllık Deneyim",
+      "projects": "Test Edilen Proje",
+      "commitment": "Kalite Taahhüdü"
+    }
+  },
+  "experience": {
+    "title": "Deneyim",
+    "items": [
+      {
+        "company": "Zeynovia",
+        "role": "Software Test Engineer",
+        "period": "Kasım 2023 - Devam",
+        "description": "Kurumsal çözümler için otomatik ve manuel test çalışmalarına liderlik ediyorum. Yüksek hızlı yazılım teslimatını sağlamak için test otomasyonu yol haritaları stratejisi oluşturuyorum."
+      },
+      {
+        "company": "Clup.com",
+        "role": "Manual QA Engineer",
+        "period": "Aralık 2023 - Devam",
+        "description": "Karmaşık sistem doğrulamaları için Web Services API, JIRA ve Java'da uzmanlaştım. iOS ve Android platformlarında Mobil Uygulama testine liderlik ediyorum."
+      },
+      {
+        "company": "Silverline Teams",
+        "role": "Software Test Engineer",
+        "period": "Ocak 2023 - Kasım 2023",
+        "description": "Web platformları için kapsamlı Test Planları ve Stratejileri tasarladım. Modern araçlarla API Testi ve Performans Testinde uzmanlaştım."
+      },
+      {
+        "company": "Osmanlar Yapı Malzemeleri",
+        "role": "Dijital Pazarlama Uzmanı",
+        "period": "Ocak 2022 - Ağustos 2023",
+        "description": "E-ticaret SEO ve Dijital Pazarlama stratejilerini yönettim. İş zekası için MS SQL Server yönetimi ve veri analizi yaptım."
+      },
+      {
+        "company": "Fazıl Çelebi Yapı Malzemeleri",
+        "role": "BT Müdürü",
+        "period": "Ekim 2015 - Aralık 2021",
+        "description": "SQL Veritabanı Yönetimi ve sistem güvenliği dahil BT operasyonlarını yönettim. Muhasebe ve ERP sistemleri (Eta, Logo) uyguladım."
+      },
+      {
+        "company": "Kendi İşim",
+        "role": "BT Danışmanı",
+        "period": "Ekim 2006 - Ekim 2014",
+        "description": "KOBİ'lere kapsamlı BT danışmanlık hizmetleri sağladım. Donanım bakımı, ağ altyapısı ve SQL Server kurulumunda uzmanlaştım."
+      }
+    ]
+  },
+  "skills": {
+    "title": "Beceriler",
+    "categories": {
+      "automation": "Otomasyon & Test",
+      "programming": "Programlama",
+      "tools": "Araçlar & Platformlar",
+      "business": "İş & Yönetim"
+    },
+    "items": {
+      "selenium": "Selenium",
+      "playwright": "Playwright",
+      "testng": "TestNG",
+      "cucumber": "Cucumber",
+      "api": "API Testing",
+      "performance": "Performance Testing",
+      "java": "Java",
+      "sql": "SQL",
+      "github": "GitHub",
+      "postman": "Postman",
+      "jira": "Jira",
+      "appium": "Appium",
+      "gauge": "Gauge",
+      "cicd": "CI/CD",
+      "marketing": "Digital Marketing",
+      "consulting": "IT Consulting",
+      "crm": "CRM Software"
+    }
+  },
+  "education": {
+    "title": "Eğitim & Sertifikalar",
+    "university": {
+      "name": "Sakarya Üniversitesi",
+      "degree": "Bilgisayar Öğretmenliği",
+      "period": "2002 - 2006"
+    },
+    "course": {
+      "name": "Software Development Engineer in Test (SDET)",
+      "year": "2021"
+    },
+    "certifications": {
+      "title": "Sertifikalar",
+      "istqb": "ISTQB Foundation Level",
+      "salesforce": "Salesforce Administrator",
+      "dynamics": "Microsoft Dynamics 365"
+    }
+  },
+  "contact": {
+    "title": "İletişime Geçelim",
+    "subtitle": "Aklınızda bir proje var mı veya fırsatları tartışmak ister misiniz? Sizden haber almak isterim.",
+    "info": {
+      "email": "E-posta",
+      "phone": "Telefon",
+      "location": "Konum"
+    },
+    "form": {
+      "name": "Adınız",
+      "email": "E-posta Adresiniz",
+      "message": "Mesajınız",
+      "submit": "Mesaj Gönder",
+      "sending": "Gönderiliyor...",
+      "success": "Mesajınız başarıyla gönderildi!",
+      "error": "Bir hata oluştu. Lütfen tekrar deneyin."
+    }
+  },
+  "footer": {
+    "copyright": "© 2026 İbrahim Balta. Tüm hakları saklıdır.",
+    "backToTop": "Yukarı Dön"
+  }
+}
