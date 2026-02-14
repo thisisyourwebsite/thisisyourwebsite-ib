@@ -13,7 +13,9 @@
       "Bash(npm run dev:*)",
       "Bash(npm install:*)",
       "Bash(npm run build:*)",
-      "Bash(git reset:*)"
+      "Bash(git reset:*)",
+      "Bash(vercel --prod)",
+      "Bash(vercel:*)"
     ]
   }
 }
